@@ -1,0 +1,1 @@
+For the time being, consult src/doc/ for more information
